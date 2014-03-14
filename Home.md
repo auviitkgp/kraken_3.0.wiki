@@ -19,4 +19,4 @@ _If you run into errors in this step, run it again and again till the download i
 
 ### ROS Tutorials
 [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)
-_Please note that we are using rosbuild (not catkin), so select the suitable version at the top of each tutorial page._
+* _Please note that we are using rosbuild (not catkin) build system, so select the suitable version at the top of each tutorial page._
