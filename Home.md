@@ -1,5 +1,5 @@
 ## Getting Started
-### Install Ubuntu 12.04
+### Install Ubuntu 12.04 LTS
 * We will work with Linux mostly. So,download and install Ubuntu 12.04 LTS version in your PC. 
 * Download from [here](http://www.ubuntu.com/download/desktop).
 * Detailed installation instructions can be found [here](https://help.ubuntu.com/community/GraphicalInstall). 
