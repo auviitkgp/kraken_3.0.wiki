@@ -5,7 +5,7 @@
 * Detailed installation instructions can be found [here](https://help.ubuntu.com/community/GraphicalInstall). 
 
 ### Install ROS Hydro
-Robot Operating System (ROS) is a software framework for robot software development. The installation instructions can be found [here](http://wiki.ros.org/fuerte/Installation/Ubuntu) . We have also listed it down for conveyance. All these commands have to be entered into your terminal.
+Robot Operating System (ROS) is a software framework for robot software development. The installation instructions can be found [here](http://wiki.ros.org/hydro/Installation/Ubuntu) . We have also listed it down for conveyance. All these commands have to be entered into your terminal.
 
 * Setup your sources.list `sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu precise main" > /etc/apt/sources.list.d/ros-latest.list` 
 * Set up your keys `wget http://packages.ros.org/ros.key -O - | sudo apt-key add -` 
