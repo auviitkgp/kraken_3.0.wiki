@@ -1,4 +1,4 @@
-# Naming  
+## Naming  
 
 * _Camelcased_ - Name starts with a capital letter, with each word starting with a capital letter and no underscores.
 
@@ -23,17 +23,15 @@
 * Namespace names
 
  2. CamelCased
-
 * Class names and other typenames
 * Message file name
 
  3. camelCased
-
 * Function and class method names
 
  4. ALL_CAPITALS
-
 * constants
+
  5.
 
 
