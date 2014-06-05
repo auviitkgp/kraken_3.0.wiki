@@ -1,4 +1,4 @@
-# **Naming**
+# Naming  
 
 * _Camelcased_ - Name starts with a capital letter, with each word starting with a capital letter and no underscores.
 
@@ -10,7 +10,7 @@
 
 ***
 
-> Use Of Naming Types
+> ###  Use Of Naming Types
 
  1. UnderScore 
 * Packages , topics and services, message fields
@@ -22,18 +22,19 @@
 * Global variables with leading g_ added
 * Namespace names
 
-2. CamelCased
+ 2. CamelCased
 
 * Class names and other typenames
 * Message file name
 
-3. camelCased
+ 3. camelCased
 
 * Function and class method names
 
-4.ALL_CAPITALS
+ 4. ALL_CAPITALS
 
 * constants
+ 5.
 
 
 
