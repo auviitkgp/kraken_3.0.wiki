@@ -14,7 +14,7 @@
 
  1. UnderScore 
 * Packages , topics and services, message fields<br>
-  for e.g. mission_planner , buoy_detection 
+    for e.g. mission_planner , buoy_detection 
 * File names (be descriptive)<br>
   for e.g. action_server.h
 * Libraries (don’t insert underscore just after lib prefix)<br>
@@ -43,5 +43,5 @@
 * constants<br>
     for e.g. MIN , MAX
 
-_[ROS Convention](http://wiki.ros.org/ROS/Patterns/Conventions)_
+_[ROS Convention](http://wiki.ros.org/ROS/Patterns/Conventions)_ <br>
 _[CppStyleGuide](http://wiki.ros.org/CppStyleGuide)_
