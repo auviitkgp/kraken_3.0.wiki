@@ -29,4 +29,5 @@ The mission planner is implemented as a [finite state machine](http://en.wikiped
 
 **Note** that Smach is a library for Python and is independent of ROS.
 
-// TO DO
+- [ ] link to doc: action server: concept and implementation: separate document
+- [ ] the states in the mission planner and the state diagram
