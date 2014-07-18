@@ -25,6 +25,8 @@ In this manner, the mission planner is the communication interface for all the c
 
 #### Implementation overview
 
-The mission planner is implemented as a [finite state machine](http://en.wikipedia.org/wiki/Finite-state_machine). An FSM can be in one of a finite number of pre-defined states. It is implemented in Python using [Smach](http://wiki.ros.org/smach) Library alongwith ROS capabilities. Note that Smach is a library for Python and is independent of ROS.
+The mission planner is implemented as a [finite state machine](http://en.wikipedia.org/wiki/Finite-state_machine). An FSM can be in one of a finite number of pre-defined states. It is implemented in Python using [Smach](http://wiki.ros.org/smach) Library alongwith ROS capabilities. 
+
+**Note** that Smach is a library for Python and is independent of ROS.
 
 // TO DO
