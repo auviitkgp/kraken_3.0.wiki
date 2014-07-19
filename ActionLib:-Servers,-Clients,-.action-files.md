@@ -42,6 +42,12 @@ The main function simply declares the ROSNode, the server and starts the server.
 
 ## `SimpleActionClient`
 
+The client has one function, the `main` function.
+
+In this function, the `SimpleActionClient` is declared.
+
+The goal is sent to the `SimpleActionServer`. And a feedback callback is also declared.
+
 // TODO
 
 ## Tutorials
