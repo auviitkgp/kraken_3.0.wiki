@@ -11,6 +11,7 @@ Throughout the execution of the goal, the server keeps returning feedback to the
 This feedback is interpreted using a callback function which is declared when the client sends a goal to the server. This feedback keeps the client updated regarding the status of the execution of the goal.
 
 [ActionLib Overview](http://wiki.ros.org/actionlib#Overview)
+
 [Client-Server Interaction](http://wiki.ros.org/actionlib#Client-Server_Interaction)
 
 There are three components of the action specification:
