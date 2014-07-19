@@ -55,6 +55,11 @@ This is the function that is called when the state machine transitions to this s
 
 5. Depending on the final result of the `SimpleActionServer`, the appropriate message is printed, and the outcome is sent to the state machine, so that the next transition can be decided.
 
+External Links:
+
+- [actionlib](http://wiki.ros.org/actionlib)
+- ActionLib Doc
+
 ## Plan
 
 - Describe how a state works
