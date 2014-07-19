@@ -29,5 +29,37 @@ The mission planner is implemented as a [finite state machine](http://en.wikiped
 
 **Note** that Smach is a library for Python and is independent of ROS.
 
+#### Implementation of a `State`
+
+##### Functions
+
+Every state will have atleast two functions, `__init__` and `execute`.
+
+- The `__init__` function
+
+This is the constructor of the object that is represented by the `Class`.
+
+- The `execute` function
+
+This is the function that is called when the state machine transitions to this state.
+
+##### Overall Process
+
+1. Inside every state, a `SimpleActionClient` will be declared. This client will wait for the `SimpleActionServer` to come online.
+
+2. Once the server and the client are online and connected, the client will send a goal to the server. While sending the goal, the client will also give a callback function to handle the feedback that will be recieved from the server. (Refer to doc on ActionLib for more details)
+
+3. When the goal has been sent to the server, the server will start trying to execute the goal. Throughout the execution, the server will also keep sending feedback to the client. This feedback will be channeled to the feedback callback function. And will be appropriately interpreted.
+
+4. Now the client will wait for predefined timeout. Once this timeout is elapsed, the server will stop executing the goal and send back a final result.
+
+5. Depending on the final result of the `SimpleActionServer`, the appropriate message is printed, and the outcome is sent to the state machine, so that the next transition can be decided.
+
+## Plan
+
+- Describe how a state works
+- Describe how the transition takes place
+- Try to make complete state diagram
+
 - [ ] link to doc: action server: concept and implementation: separate document
 - [ ] the states in the mission planner and the state diagram
