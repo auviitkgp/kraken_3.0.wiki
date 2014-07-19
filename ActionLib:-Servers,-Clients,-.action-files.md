@@ -2,7 +2,7 @@
 
 ## Overview
 
-This provides an internal state machine, which has a logical base.
+An ActionServer and Client architecture is in itself a State Machine. This State machine has states such as `waiting`, `executing`, `success`, `timed_out` etc.
 
 When the server is started, and the client has given a goal to the server, the server starts executing the goal.
 
