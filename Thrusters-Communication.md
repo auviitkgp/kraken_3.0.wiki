@@ -15,4 +15,4 @@ SDA means Serial Data Line and SCL means Serial Clock Line. SDA is used for data
 [I2C Tutorial](http://maxembedded.com/2014/02/09/inter-integrated-circuits-i2c-basics/)
 
 ## Datasheet of the Thruster
-[Seabotix Thruster Datasheet](https://drive.google.com/?tab=wo&authuser=0#folders/0B2WBV2B10YnAbjRfTkhvZkFIV1k)
+[Seabotix Thruster Datasheet](https://drive.google.com/file/d/0B2WBV2B10YnAQW9ESWpQZUNIMzg/edit?usp=sharing)
