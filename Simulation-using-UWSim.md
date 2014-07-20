@@ -78,4 +78,6 @@ All objects can be linked and oriented in similar manner.
 
 The edited xml file can be used to generate the custom pool by running an executable file **kraken_visualization_launcher** found at **kraken_3.0/simulator_stack/kraken_visualization**.
 
-`
+This launcher file uses the command `rosrun uwsim uwsim --configfile kraken/scenes/UWSim_scene.xml` to launch the simulator.
+
+In case of poor graphic capabilities of machine, use the command `rosrun uwsim uwsim --configfile --disableShaders kraken/scenes/UWSim_scene.xml`
