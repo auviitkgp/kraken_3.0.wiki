@@ -34,6 +34,7 @@ The following headers need to be included
 
 1.Name space is a collection of classes.By adding "include namespace cv" we can access all the functions inside the namespace cv which is otherwise possible only by cv::functionname.
 
+**GETTING STARTED**
 
 2.A code that captures the frames and apply gaussian blur is given below.
 
