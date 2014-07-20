@@ -74,3 +74,6 @@ There are functions which draw  required shapes from given contours:
 
 1. BoundingRect()- draws a rectangle bounding the contour.
 2. minEnclosingCircle() - draws the smallest circle around the contours.
+
+
+
