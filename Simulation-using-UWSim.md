@@ -7,7 +7,7 @@ The simulator is used to emulate the conditions of the actual pool and is implem
 
 There are deb packages pre-compiled for Ubuntu and ROS Groovy / Hydro. Assuming you have the ROS repositories already added to your sources.list, the following command will install UWSim and all its dependencies:
 
-`apt-get install ros-hydro-uwsim`
+`sudo apt-get install ros-hydro-uwsim`
 
 Read more [here]('http://www.irs.uji.es/uwsim/wiki/index.php?title=Installing_UWSim')
 
