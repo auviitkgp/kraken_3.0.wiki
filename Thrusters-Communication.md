@@ -11,7 +11,8 @@
 One of the grey lines is SDA and the other is SCL.
 SDA means Serial Data Line and SCL means Serial Clock Line. SDA is used for data transmission and SCL is used to control data transmission.
 
-## [I2C Tutorial](http://maxembedded.com/2014/02/09/inter-integrated-circuits-i2c-basics/)
+## Tutorial in I2C Communication
+[I2C Tutorial](http://maxembedded.com/2014/02/09/inter-integrated-circuits-i2c-basics/)
 
 ## Datasheet of the Thruster
 [Seabotix Thruster Datasheet](https://drive.google.com/?tab=wo&authuser=0#folders/0B2WBV2B10YnAbjRfTkhvZkFIV1k)
