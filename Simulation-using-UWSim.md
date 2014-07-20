@@ -9,7 +9,7 @@ There are deb packages pre-compiled for Ubuntu and ROS Groovy / Hydro. Assuming 
 
 `apt-get install ros-hydro-uwsim`
 
-Read more [here] ('http://www.irs.uji.es/uwsim/wiki/index.php?title=Installing_UWSim')
+Read more [here]('http://www.irs.uji.es/uwsim/wiki/index.php?title=Installing_UWSim')
 
 ##Running
 
