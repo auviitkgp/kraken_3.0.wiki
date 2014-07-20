@@ -48,7 +48,11 @@ In this function, the `SimpleActionClient` is declared.
 
 The goal is sent to the `SimpleActionServer`. And a feedback callback is also declared.
 
-// TODO
+Whenever the feedback is returned from the server, this feedback callback is called with the feedback returned as a parameter.
+
+This feedback maybe appropriately interpreted.
+
+Also, we declare the actions to be done in case the status of the goal is set as `succeeded` or `timed_out`.
 
 ## Tutorials
 
