@@ -25,11 +25,11 @@ The first time you run UWSim, it will ask for downloading a data package that wi
 
 `rostopic list`
 
-#Creating Custom Scenes
+# Creating Custom Scenes
 
 The urdf file is the robot description file that is used to simulate the scene. To read on how to build and parse a urdf file read [this](http://wiki.ros.org/urdf/Tutorials/Create%20your%20own%20urdf%20file) tutorial.
 
-For kraken 3.0, the UWSim will generate a scene using the data fed into the xml file **scenes.urdf** found at **kraken_3.0/simulator_stack/kraken_visualization/kraken/scenes**.  [Github](https://github.com/iit-kgp-auv-team/kraken_3.0/blob/master/simulator_stack/kraken_visualization/kraken/scenes/scene.urdf)
+For kraken 3.0, the UWSim will generate a scene using the data fed into the xml file **scenes.urdf** found at **kraken_3.0/simulator_stack/kraken_visualization/kraken/scenes**.  [Open this file on Github](https://github.com/iit-kgp-auv-team/kraken_3.0/blob/master/simulator_stack/kraken_visualization/kraken/scenes/scene.urdf)
 
 
 The objects used in the pool like gate marker, other markers, and buoys are exported into the xml file using its path and the data is changed to place it at appropriate position by joining it to the pool object and appropriate orientation.
