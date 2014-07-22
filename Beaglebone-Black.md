@@ -7,7 +7,7 @@ Visit @  http://elinux.org/Beagleboard:BeagleBoneBlack for more component descri
 * 65 possible digital I/O pins
 * 2 IC Ports
 * 8 PWM and 4 timers.
-
+![https://drive.google.com/file/d/0BzFLE2vC375OemJjOUt2Q1VfZHc/edit?usp=sharing](https://drive.google.com/file/d/0BzFLE2vC375OemJjOUt2Q1VfZHc/edit?usp=sharing)
 P8 and P9 header can be found here.. @ http://derekmolloy.ie/beaglebone/beaglebone-gpio-programming-on-arm-embedded-linux/
 
 ### SOFTWARE COMPABILTY
