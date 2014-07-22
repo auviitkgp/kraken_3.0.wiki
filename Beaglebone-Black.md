@@ -4,9 +4,14 @@
    ![Beaglebone image](https://drive.google.com/file/d/0BzFLE2vC375OUllKdHlCc1VGS1E/edit?usp=sharing)                                           
 
 Visit @  http://elinux.org/Beagleboard:BeagleBoneBlack for more component description.
-* 65 possible digital I/O pins
-* 2 IC Ports
-* 8 PWM and 4 timers.
+* 65 Digital Pins at 3.3V
+* 2x I2C
+* 2x SPI
+* 2x CAN Bus
+* 4 Timers
+* 4x UART
+* 8x PWM
+* A/D Converter
 
 P8 and P9 header can be found here.. @ http://derekmolloy.ie/beaglebone/beaglebone-gpio-programming-on-arm-embedded-linux/
 
@@ -89,8 +94,27 @@ If you've used the the image to flash Ubuntu to the eMMC, the default username f
 
 ssh ubuntu@192.168.7.2 or with ssh –x 
 
-SSH on ububtu
+SSH on ubuntu
 
 Do with command line.
 
 
+## 4.Programming Beaglebone Black
+### 1.USING ADAFRUIT LIBRARIES
+**Setting up IO Python Library on BeagleBone Black**
+
+1.Installation on Angstrom
+
+https://learn.adafruit.com/setting-up-io-python-library-on-beaglebone-black/installation
+
+2.Installation on Ubuntu
+
+https://learn.adafruit.com/setting-up-io-python-library-on-beaglebone-black/installation-on-ubuntu
+
+**Using the Adafruit_BBIO Library**
+
+https://learn.adafruit.com/setting-up-io-python-library-on-beaglebone-black/using-the-bbio-library
+
+### 2.USING Cloud9 IDE.
+### 3.USING BONESCRIPT LIBRARY
+### 4.USING C++
