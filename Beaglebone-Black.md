@@ -4,14 +4,9 @@
    ![Beaglebone image](https://drive.google.com/file/d/0BzFLE2vC375OUllKdHlCc1VGS1E/edit?usp=sharing)                                           
 
 Visit @  http://elinux.org/Beagleboard:BeagleBoneBlack for more component description.
-* 65 Digital Pins at 3.3V
-* 2x I2C
-* 2x SPI
-* 2x CAN Bus
-* 4 Timers
-* 4x UART
-* 8x PWM
-* A/D Converter
+* 65 possible digital I/O pins
+* 2 IC Ports
+* 8 PWM and 4 timers.
 
 P8 and P9 header can be found here.. @ http://derekmolloy.ie/beaglebone/beaglebone-gpio-programming-on-arm-embedded-linux/
 
@@ -94,27 +89,28 @@ If you've used the the image to flash Ubuntu to the eMMC, the default username f
 
 ssh ubuntu@192.168.7.2 or with ssh –x 
 
-SSH on ubuntu
+SSH on ububtu
 
 Do with command line.
 
+###Device Tree Overlays
+GPIO stands for general purpose input output. Beaglebone black has 4 banks of 32 gpio's. Some of which are already allocated. Rest can be allocated for input or output. Refer to the video by derek molloy regarding the process of making changes using the terminal.
+ 
+https://www.youtube.com/watch?v=wui_wU1AeQc
 
-## 4.Programming Beaglebone Black
-### 1.USING ADAFRUIT LIBRARIES
-**Setting up IO Python Library on BeagleBone Black**
+Device tree is a data structure for describing hardware. The device tree description on beaglebone black is a .dts file which is compiled to form a .dtbo file, which needs to be moved to /lib/firmware. The two tables there about all the pins are quite useful. One should carefully try to go through them. In the Beagle bone System Reference Manual the control pin register field description is provided in the order of writing the device tree overlay is given. We use the binary code for 7 to enable the gpio configuration (in the given pin) in the last three registers.
 
-1.Installation on Angstrom
+The two environment variables can be set as (mainly as an alias for the long address)
+export SLOTS =/sys/devices/bone_capemgr.9/slot
+export PINS=/sys/kernel/debug/pinctrl/48e10800.pinmux/pins
+48e10800 is the offset of the pin you want to change the device tree overlay.
+Use the build commaand to compile the .dts file. The echo command is used then to run the complied file 
+echo <filename> $SLOTS
+Now once the device tree overlay are changed we can work upon running the commands on the pins actually. With the circuit setting in the video we can easily set the input output configuration of the pins.
+cd /sys/class/gpio  
+echo 60 > export
+Then in the gpio60 folder change the respective values to see the effect. the 'cat' command is used see the value and 'echo' to change.
+Later you can unexport the gpio60 from the directory.
 
-https://learn.adafruit.com/setting-up-io-python-library-on-beaglebone-black/installation
 
-2.Installation on Ubuntu
 
-https://learn.adafruit.com/setting-up-io-python-library-on-beaglebone-black/installation-on-ubuntu
-
-**Using the Adafruit_BBIO Library**
-
-https://learn.adafruit.com/setting-up-io-python-library-on-beaglebone-black/using-the-bbio-library
-
-### 2.USING Cloud9 IDE.
-### 3.USING BONESCRIPT LIBRARY
-### 4.USING C++
