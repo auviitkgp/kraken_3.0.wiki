@@ -101,14 +101,22 @@ https://www.youtube.com/watch?v=wui_wU1AeQc
 Device tree is a data structure for describing hardware. The device tree description on beaglebone black is a .dts file which is compiled to form a .dtbo file, which needs to be moved to /lib/firmware. The two tables there about all the pins are quite useful. One should carefully try to go through them. In the Beagle bone System Reference Manual the control pin register field description is provided in the order of writing the device tree overlay is given. We use the binary code for 7 to enable the gpio configuration (in the given pin) in the last three registers.
 
 The two environment variables can be set as (mainly as an alias for the long address)
+
 export SLOTS =/sys/devices/bone_capemgr.9/slot
+
 export PINS=/sys/kernel/debug/pinctrl/48e10800.pinmux/pins
+
 48e10800 is the offset of the pin you want to change the device tree overlay.
 Use the build commaand to compile the .dts file. The echo command is used then to run the complied file 
+
 echo <filename> $SLOTS
+
 Now once the device tree overlay are changed we can work upon running the commands on the pins actually. With the circuit setting in the video we can easily set the input output configuration of the pins.
+
 cd /sys/class/gpio  
+
 echo 60 > export
+
 Then in the gpio60 folder change the respective values to see the effect. the 'cat' command is used see the value and 'echo' to change.
 Later you can unexport the gpio60 from the directory.
 
