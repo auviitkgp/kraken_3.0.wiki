@@ -31,3 +31,11 @@
 /kraken/thrusterData4Thruster
 
 /kraken/thrusterData6Thruster
+
+
+
+
+TO export header files and libraries to other packages u've to add this in manifest.xml
+<export>
+  	<cpp cflags="-I${prefix}/include/" lflags="-Wl,-rpath,${prefix}/lib -L${prefix}/lib -l<package name>" />
+  </export>
