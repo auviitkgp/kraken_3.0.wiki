@@ -76,5 +76,16 @@ There are functions which draw  required shapes from given contours:
 1. BoundingRect()- draws a rectangle bounding the contour.
 2. minEnclosingCircle() - draws the smallest circle around the contours.
 
+**TASKS**
+ The three tasks are bouy detection,validation gate,and marker detection
+
+
+### BOUY DETECTION
+ We need to hit the balloon of the correct color
+The image from the camera is first is converted into the hsv and color thresholding is done.The image is then blurred and the small blobs are removed by using the functions from the blob library.The function findCountours is used for finding the contours and minenclosCircle is used for getting the center and radius of the circle.
+
+### VALIDATION GATE
+
+
 
 
