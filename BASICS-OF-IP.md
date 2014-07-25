@@ -86,6 +86,11 @@ The image from the camera is first is converted into the hsv and color threshold
 
 ### VALIDATION GATE
 
+Two adjacent sides of a rectangle will be given,we need to pass through the centre of the rectangle.
+The image is converted into hsv,threshold conditions are applied and blurred.Using the Houghlines function we can get the coordinates of the end points of the houghline.By applying the boundary condition to the coordinates we can extract the coordinates of the end points,hence we can find the midpoint.
+### MARKER DETECTION
+We need to detect the rectangular box in the water and align to it.
+The image is converted into hsv,threshold conditions are applied and blurred.
 
 
 
