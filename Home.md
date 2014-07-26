@@ -9,23 +9,23 @@ Robot Operating System (ROS) is an open-source software framework for robot soft
 
 * Open terminal by pressing `(Alt+Ctrl+T)`
 * Setup your sources.list:  
-```sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu precise main" > /etc/apt/sources.list.d/ros-latest.list'```
+    ```sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu precise main" > /etc/apt/sources.list.d/ros-          latest.list'```
 * Set up your keys:  
-`wget http://packages.ros.org/ros.key -O - | sudo apt-key add -` 
+    `wget http://packages.ros.org/ros.key -O - | sudo apt-key add -` 
 * Make sure you have re-indexed the ROS.org server:  
-`sudo apt-get update`
+    `sudo apt-get update`
 * Install full desktop package of hydro:  
-`sudo apt-get install ros-hydro-desktop-full`  
-__If you run into errors in this step, run it again and again till the download is complete.__
+    `sudo apt-get install ros-hydro-desktop-full`  
+This package is quite huge and takes more than a few minutes to complete, and there is a good chance of the download process being interrupted. So __if you run into errors in this step, run it repeatedly till the download is complete.__
 * Environment Setup:  
-`echo "source /opt/ros/hydro/setup.bash" >> ~/.bashrc`  
-`. ~/.bashrc`
+    `echo "source /opt/ros/hydro/setup.bash" >> ~/.bashrc`  
+    `. ~/.bashrc`
 * Install rosdep and rosinstall:  
-`sudo apt-get install python-rosinstall python-rosdep`
+    `sudo apt-get install python-rosinstall python-rosdep`
 * Initialize rosdep:  
-`sudo resdep init`  
+    `sudo resdep init`  
 followed by  
-`rosdep update`
+    `rosdep update`
 
 ### ROS Tutorials
 [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)  
