@@ -21,7 +21,14 @@ After that, the following command should start UWSim:
 
 `rosrun uwsim uwsim`
 
-The first time you run UWSim, it will ask for downloading a data package that will be installed under ~/.uwsim. After that, a window should appear showing a default scenario and robot. Inside the simulator, you can freely move the camera with the mouse. With the simulator running, you can check the list of ROS topics involved:
+The first time you run UWSim, it will ask for downloading a data package that will be installed under ~/.uwsim. After that, a window should appear showing a default scenario and robot. Inside the simulator, you can freely move the camera with the mouse. 
+
+
+![](https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/s600x600/10530675_10202528032861930_1692689983742120540_n.jpg?oh=654d5fddf9c22342f7059636763aa58c&oe=544609CD&__gda__=1415187318_53e28b6e7687b8ca3fc1a23e27770c45)
+
+
+
+With the simulator running, you can check the list of ROS topics involved:
 
 `rostopic list`
 
