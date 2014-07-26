@@ -7,10 +7,9 @@
 ### Install ROS Hydro
 Robot Operating System (ROS) is an open-source software framework for robot software development which we use in our project, specifically its Hydro release version. Installation instructions can be found [here](http://wiki.ros.org/hydro/Installation/Ubuntu) . We have also listed it down for convenience. 
 
-* Open terminal:  
-Press `(Alt+Ctrl+T)`
+* Open terminal by pressing `(Alt+Ctrl+T)`
 * Setup your sources.list:  
-`sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu precise main" > /etc/apt/sources.list.d/ros-latest.list'` 
+```sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu precise main" > /etc/apt/sources.list.d/ros-latest.list'```
 * Set up your keys:  
 `wget http://packages.ros.org/ros.key -O - | sudo apt-key add -` 
 * Make sure you have re-indexed the ROS.org server:  
@@ -29,5 +28,5 @@ followed by
 `rosdep update`
 
 ### ROS Tutorials
-[ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)
+[ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)  
 __IMPORTANT : Please note that we are using rosbuild (not catkin) build system, so select the suitable version at the top of each tutorial page.__
