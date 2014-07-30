@@ -121,5 +121,7 @@ Then in the gpio60 folder change the respective values to see the effect. the 'c
 Later you can unexport the gpio60 from the directory.
 
 ## 4.Programming Beaglenone black
-### 1.
+### 1.Using cloud9  IDE
+### 2.using c++ 
+### 3.using adafruit libraries
 
