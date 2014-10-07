@@ -27,6 +27,17 @@ This package is quite huge and takes more than a few minutes to complete, and th
 followed by  
     `rosdep update`
 
+####Setting up ROS workspace
+We need to create and configure a default ROS workspace for our ROS packages
+* In your terminal, enter: 
+    `rosws init ~/ros_workspace /opt/ros/hydro`
+* Followed by:
+    `export ROS_WORKSPACE=~/ros_workspace`
+* And then:
+    `export ROS_PACKAGE_PATH=$ROS_PACKAGE_PATH:$ROS_WORKSPACE`
+* Source your updated bashrc using:
+    `. ~/.bashrc`
+
 ### ROS Tutorials
 [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)  
 __IMPORTANT : Please note that we are using rosbuild (not catkin) build system, so select the suitable version at the top of each tutorial page.__
