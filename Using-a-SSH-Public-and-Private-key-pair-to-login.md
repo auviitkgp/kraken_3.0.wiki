@@ -24,5 +24,5 @@ $EDITOR ~/.ssh/authorized_keys
 
 References:
 
-[1]: [Article on DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2)
+[1]: [Article on DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2)  
 [2]: [Page on Ubuntu Help](https://help.ubuntu.com/community/SSH/OpenSSH/Keys)
