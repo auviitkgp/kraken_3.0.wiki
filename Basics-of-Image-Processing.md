@@ -1,43 +1,35 @@
 **PREREQUISITES**
 
-1.install ros ([ros ](http://wiki.ros.org/hydro/Installation/Ubuntu)) and opencv will be installed with it.
+1. Install [ros](http://ros.org) (OpenCV is bundled with ROS.)
 
-2.install qtcreater  ([qt creater](https://qt-project.org/wiki/Install_Qt_5_on_Ubuntu))
+2. Install [qt creater](https://qt-project.org/wiki/Install_Qt_5_on_Ubuntu)
 
-3.create a package and add all the required dependencies.
-  one way is adding the dependency in manifest.xml file ex: `<depend package="opencv2"/>`.
+3. Create a package and add all the required dependencies.
+  one way is adding the dependency in `manifest.xml` file ex: `<depend package="opencv2"/>`.
 
-4.create a .cpp file in src folder.
+4. Create a `.cpp` file in `src/`.
 
-5.open the cmakelists.txt using qt creater.
+5. Open the `CMakeLists.txt` using qt creater.
 
-
-**BASICS OF IP**
-
-1.image processing is processing a given image which may be a photograph or a video frame. The output of image processing may be either an image or a set of characteristics or parameters related to the image.
-
-2.now write the code inside the .cpp file.
-
-**HEADERS**
+**Headers**
 
 1.The purpose of a header file is to hold declarations for other files to use.
 
 The following headers need to be included
 
-`#include <iostream>`
-`#include <ros/ros.h>`
-`#include <opencv/cv.h>`
-`#include <opencv/cxcore.h>`
-`#include <opencv/highgui.h>`
-
-**NAMESPACE**
-
-1.Name space is a collection of classes.By adding "include namespace cv" we can access all the functions inside the namespace cv which is otherwise possible only by cv::functionname.
-
-**GETTING STARTED**
-
-2.A code that captures the frames and apply gaussian blur is given below.
+```cpp
+#include <iostream>
+#include <ros/ros.h>
+#include <opencv/cv.h>
+#include <opencv/cxcore.h>
+#include <opencv/highgui.h>
 ```
+
+## Getting Started
+
+A code that captures the frames and applies the Gaussian blur is given below.
+
+```cpp
 #include "cv.h"
 #include "highgui.h"
 
@@ -76,20 +68,21 @@ There are functions which draw  required shapes from given contours:
 1. BoundingRect()- draws a rectangle bounding the contour.
 2. minEnclosingCircle() - draws the smallest circle around the contours.
 
-**TASKS**
- The three tasks are bouy detection,validation gate,and marker detection
 
+## Tasks
 
-### BOUY DETECTION
+The three tasks are:
+
+### Buoy Detection
  We need to hit the balloon of the correct color
 The image from the camera is first is converted into the hsv and color thresholding is done.The image is then blurred and the small blobs are removed by using the functions from the blob library.The function findCountours is used for finding the contours and minenclosCircle is used for getting the center and radius of the circle.
 
-### VALIDATION GATE
+### Validation Gate
 
 Two adjacent sides of a rectangle will be given,we need to pass through the centre of the rectangle.
 The image is converted into hsv,threshold conditions are applied and blurred.Using the Houghlines function we can get the coordinates of the end points of the Houghline.By applying the boundary condition to the coordinates we can extract the coordinates of the end points,hence we can find the midpoint.
 
-### MARKER DETECTION
+### Marker Detection
 
 We need to detect the rectangular marker in the water and align to it.
 The image is converted into hsv,threshold conditions are applied ,clutters are removed.Then using rotatedrect lines are drawn across the marker and the vehicle is aligned accordingly.
