@@ -37,30 +37,30 @@ The following headers need to be included
 **GETTING STARTED**
 
 2.A code that captures the frames and apply gaussian blur is given below.
+```
+#include "cv.h"
+#include "highgui.h"
 
-`#include "cv.h"`
-`#include "highgui.h"`
+using namespace cv;
 
-`using namespace cv;`
+int main(int, char**)
+{
+    VideoCapture cap(0);
+    if(!cap.isOpened()) return -1;//this checks whether the camera is opened or not
 
-`int main(int, char**)`
-`{`
-    `VideoCapture cap(0);`
-    `if(!cap.isOpened()) return -1;`//this checks whether the camera is opened or not
-
-    `Mat frame, edges;`
-    `for(;;)`
-    `{`
-        `cap >> frame;`                                          //cap takes each frame from the camera
-        `cvtColor(frame, edges, CV_BGR2GRAY);`
-        `GaussianBlur(edges, edges, Size(7,7), 1.5, 1.5);`
-        `Canny(edges, edges, 0, 30, 3);`
-        `imshow("edges", edges);`                       //prints the output image in a new window named edges
-        `if(waitKey(30) >= 0) break;`
-    `}`
-    `return 0;`
-`}`
-
+    Mat frame, edges;
+    for(;;)
+    {
+        cap >> frame;                                          //cap takes each frame from the camera
+        cvtColor(frame, edges, CV_BGR2GRAY);
+        GaussianBlur(edges, edges, Size(7,7), 1.5, 1.5);
+        Canny(edges, edges, 0, 30, 3);
+        imshow("edges", edges);                       //prints the output image in a new window named edges
+        if(waitKey(30) >= 0) break;
+    }
+    return 0;
+}
+```
 Images or frames are stored in the form of a matrix in the digital world.We use the variable Mat . More ([here](http://docs.opencv.org/doc/tutorials/core/mat_the_basic_image_container/mat_the_basic_image_container.html)) 
  
 You can find what the fucntions in the above code do by searching ([here](http://docs.opencv.org/genindex.html)).
