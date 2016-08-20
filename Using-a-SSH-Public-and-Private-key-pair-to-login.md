@@ -10,7 +10,11 @@ sudo apt-get xclip
 cat ~/.ssh/auv.pub | xclip -selection clipboard
 
 # now SSH into the vehicle using your password
-# and open the ~/.ssh/authorized_keys file in
+
+ssh teamauv@192.168.10.12 # Updated 20th August, 2016
+# Enter the password when prompted
+
+# open the ~/.ssh/authorized_keys file in
 # your favorite editor
 
 $EDITOR ~/.ssh/authorized_keys
